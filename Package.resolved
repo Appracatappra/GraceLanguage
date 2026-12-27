@@ -24,8 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Appracatappra/SwiftletUtilities",
       "state" : {
-        "revision" : "9ef9333b19433eb9a6d344a1ed0c1c00fb232e5a",
-        "version" : "2.1.3"
+        "revision" : "95308eb0de42186e1e9d33bddaa78b090c16ef84",
+        "version" : "2.1.4"
       }
     }
   ],

@@ -8,7 +8,7 @@ final class GraceLanguageTests: XCTestCase {
         import StandardLib;
         
         main {
-            var n:int = 5;
+            var n:integer = 5;
             var x:int = 5;
         
             return ($n + $x);

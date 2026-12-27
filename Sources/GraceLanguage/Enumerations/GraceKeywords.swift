@@ -139,7 +139,7 @@ public enum GraceKeyword: String {
             case .variableKey, .defineKey:
                 key = .varKey
             case .integerKey:
-                key = .integerKey
+                key = .intKey
             case .booleanKey, .trueFalseKey, .yesNoKey:
                 key = .boolKey
             case .numberKey:
@@ -161,7 +161,7 @@ public enum GraceKeyword: String {
             case .equalKey, .equalsKey:
                 key = .equal
             case .andKey:
-                key = andSymbol
+                key = .andSymbol
             case .orKey:
                 key = .orSymbol
             case .notEqualKey:
